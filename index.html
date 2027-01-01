@@ -184,9 +184,9 @@ var RESP={
   chips([BACK]);
  },
  dep:async function(){
-  var D=["Atendimento excelente na Ferragem do Zeca! Todas as vezes muito bem atendido, com toda a atenção, esclarecimento e transparência nas informações. Além disso, os produtos são de ótima qualidade. É muito bom contar com um lugar que realmente se preocupa com o cliente. Recomendo!","Ótimo atendimento! Encontro tudo o que preciso, produtos de qualidade, bons preços e uma equipe muito atenciosa. Recomendo a Ferragem!","Excelente atendimento, consegui o que procurava bem rápido e por um preço super bacana. O pessoal foi bem atencioso e me ajudou da melhor forma.","Lugar completo. Lá você acha tudo que precisa. Recomendo.","Recomendo com todo o prazer, lugar ótimo com grande variedade de produtos, atendimento de excelentíssima qualidade, entra como cliente e sai como amigo.","Loja extremamente completa e atendimento excepcional.","Sempre muito bem atendido."];
+  var D=[["Luis Afonso","Atendimento excelente na Ferragem do Zeca! Todas as vezes muito bem atendido, com toda a atenção, esclarecimento e transparência nas informações. Além disso, os produtos são de ótima qualidade. É muito bom contar com um lugar que realmente se preocupa com o cliente. Recomendo!"],["Jai Andrade","Ótimo atendimento! Encontro tudo o que preciso, produtos de qualidade, bons preços e uma equipe muito atenciosa. Recomendo a Ferragem!"],["Vini","Recomendo com todo o prazer, lugar ótimo com grande variedade de produtos, atendimento de excelentíssima qualidade, entra como cliente e sai como amigo."],["Pedro Costa Cardoso","Excelente atendimento, consegui o que procurava bem rápido e por um preço super bacana. O pessoal foi bem atencioso e me ajudou da melhor forma."],["Andre Vasata","Lugar completo. Lá você acha tudo que precisa. Recomendo."]];
   await bot(['Isso é o que nossos clientes contam no Google:',
-   el('<div class="carousel">'+D.map(function(t){return '<div class="dep"><q>'+t+'</q><span>Cliente no Google</span></div>'}).join('')+'</div>'),
+   el('<div class="carousel">'+D.map(function(d){return '<div class="dep"><q>'+d[1]+'</q><span>'+d[0]+' · avaliação no Google</span></div>'}).join('')+'</div>'),
    el('<div class="links">'+lnk(REVIEW,I.star,'Avaliar no Google','Conta como foi a sua experiência',true,'Avaliar no Google')+'</div>')]);
   chips([BACK]);
  },
